@@ -1,0 +1,11 @@
+{
+  "name": "awesome-mcp-ptbr",
+  "version": "1.0.0",
+  "description": "Catálogo curado em português de servidores MCP (Model Context Protocol) testados para devs e construtores de IA no Brasil.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "validar": "node scripts/validar-catalogo.mjs",
+    "validar:links": "node scripts/validar-catalogo.mjs --check-urls"
+  }
+}

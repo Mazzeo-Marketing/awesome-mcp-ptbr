@@ -1,0 +1,15 @@
+name: Validar Catálogo Awesome MCP PT-BR
+
+on:
+  workflow_dispatch:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validar schema do catálogo, sincronia com README e links
+        run: node scripts/validar-catalogo.mjs --check-urls
