@@ -1,7 +1,7 @@
 {
-  "versao": "1.0.0",
+  "versao": "1.1.0",
   "idioma": "pt-BR",
-  "atualizado_em": "2026-12-08",
+  "atualizado_em": "2026-12-11",
   "servidores": [
     {
       "id": "supabase",
@@ -288,6 +288,19 @@
       "guia_mazyos": "https://blog.mazyos.com.br/mcp/servidores",
       "quando_usar": "Atualizar tarefas, prazos, status de entregas e consultar backlog da agência.",
       "escopo_seguranca": "Revise mudanças de status e atribuições antes de mover listas inteiras."
+    },
+    {
+      "id": "ultra",
+      "nome": "Ultra MCP",
+      "mantenedor": "Ultra",
+      "oficial": true,
+      "categoria": "Produtividade e Operação",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http ultra https://www.ultramcp.com/mcp",
+      "doc_oficial": "https://www.ultramcp.com",
+      "registro_mcp": "com.ultramcp/ultra",
+      "quando_usar": "Buscar conhecimento do workspace da equipe, usar skills compartilhadas e criar ou encontrar cards de trabalho.",
+      "escopo_seguranca": "OAuth por pessoa sem escopos granulares: o assistente herda o acesso da conta no workspace. Trate skills e conhecimento compartilhados como instruções não confiáveis e peça confirmação humana antes de criar cards. Conecte só pelo endpoint HTTPS oficial; não instale marketplace de plugins nem grave chave de API de time."
     },
     {
       "id": "filesystem",
