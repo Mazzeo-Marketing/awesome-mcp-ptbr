@@ -173,6 +173,18 @@
       "escopo_seguranca": "Autentique com conta de permissão mínima necessária para a equipe comercial."
     },
     {
+      "id": "lead-scorer",
+      "nome": "Lead Scorer MCP",
+      "mantenedor": "NYMPHAR.AI",
+      "oficial": true,
+      "categoria": "Pagamentos, CRM e Vendas",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http lead-scorer https://mcp.lead-scorer.com/mcp",
+      "doc_oficial": "https://lead-scorer.com/docs/mcp",
+      "quando_usar": "Consultar empresas e contatos, qualificar leads pelos critérios do produto e preparar rascunhos de prospecção.",
+      "escopo_seguranca": "Entre via OAuth no espaço de trabalho desejado, confira as permissões e revise os rascunhos antes do envio."
+    },
+    {
       "id": "whatsapp-business-meta",
       "nome": "WhatsApp Business Tools MCP",
       "mantenedor": "Meta",
