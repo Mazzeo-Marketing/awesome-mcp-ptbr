@@ -52,6 +52,7 @@ Os mesmos dados existem em formato estruturado em [`catalogo/servidores.json`](c
 | **Stripe MCP** | Stripe | `http` | Assinaturas, faturas, produtos e depuração de checkout | [Docs](https://docs.stripe.com/mcp) · [Guia PT-BR](https://blog.mazyos.com.br/integrar-pix-asaas-stripe) |
 | **RD Station MCP** | RD Station | `http` | Funis, leads e negociações no RD Station Marketing, CRM e Conversas | [Docs](https://www.rdstation.com/inteligencia-artificial/mcp/) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
 | **HubSpot MCP** | HubSpot | `http` | Contatos, negócios, atividades e rascunhos de campanha | [Docs](https://developers.hubspot.com/docs/apps/developer-platform/build-apps/integrate-with-the-remote-hubspot-mcp-server) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
+| **Lead Scorer MCP** | NYMPHAR.AI | `http` | Consultar empresas e contatos, qualificar leads e preparar rascunhos de prospecção | [Docs](https://lead-scorer.com/docs/mcp) |
 | **WhatsApp Business Tools MCP** | Meta | `http` | Contas WABA, templates `UTILITY` e webhooks na Cloud API | [Docs](https://developers.facebook.com/documentation/mcp/whatsapp-business-tools-mcp) · [Guia PT-BR](https://blog.mazyos.com.br/automacao-de-whatsapp/api-oficial-preco) |
 
 ### Automação e Orquestração
