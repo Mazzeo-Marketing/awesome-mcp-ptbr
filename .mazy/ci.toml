@@ -4,5 +4,5 @@
 name = "validar"
 ram_mb = 1024
 cpus = 1
-timeout_min = 10
-run = "node scripts/validar-catalogo.mjs --check-urls"
+timeout_min = 20
+run = "node scripts/validar-catalogo.mjs --check-urls && node scripts/oraculo-catalogo.mjs"

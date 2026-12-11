@@ -6,6 +6,7 @@
   "license": "MIT",
   "scripts": {
     "validar": "node scripts/validar-catalogo.mjs",
-    "validar:links": "node scripts/validar-catalogo.mjs --check-urls"
+    "validar:links": "node scripts/validar-catalogo.mjs --check-urls",
+    "testar": "node scripts/oraculo-catalogo.mjs"
   }
 }
