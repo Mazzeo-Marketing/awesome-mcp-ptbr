@@ -1,5 +1,5 @@
 {
-  "versao": "1.1.0",
+  "versao": "1.2.0",
   "idioma": "pt-BR",
   "atualizado_em": "2026-12-11",
   "servidores": [
@@ -300,6 +300,18 @@
       "guia_mazyos": "https://blog.mazyos.com.br/mcp/servidores",
       "quando_usar": "Atualizar tarefas, prazos, status de entregas e consultar backlog da agência.",
       "escopo_seguranca": "Revise mudanças de status e atribuições antes de mover listas inteiras."
+    },
+    {
+      "id": "ultra",
+      "nome": "Ultra MCP",
+      "mantenedor": "Ultra",
+      "oficial": true,
+      "categoria": "Produtividade e Operação",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http ultra https://www.ultramcp.com/mcp",
+      "doc_oficial": "https://www.ultramcp.com/documentation/agents/overview",
+      "quando_usar": "Buscar conhecimento do workspace da equipe, usar skills compartilhadas e criar ou encontrar cards de trabalho.",
+      "escopo_seguranca": "Login OAuth por pessoa pelo endpoint oficial com www (o domínio sem www responde 308 e atrapalha a descoberta OAuth); cada conexão vale para um único workspace, o que estiver ativo no Ultra no momento de conectar. Como o servidor OAuth publica só os escopos openid, profile, email e offline_access (com refresh_token, sem escopo read-only no token), aplique menor privilégio no painel do Ultra: opere com papel Member e peça ao administrador do workspace para liberar em Teams apenas a coluna View e as ferramentas estritamente necessárias — atenção às integrações do workspace, cujas chamadas usam a conta externa de quem criou a conexão, e aos Custom MCPs adicionados por administradores. Trate skills, conhecimento e Custom MCPs compartilhados como conteúdo não confiável (prompt injection) e peça confirmação humana antes de criar cards, editar páginas de conhecimento ou acionar integrações. Entradas, respostas e, quando o agente o envia, o prompt de cada chamada ficam registrados em Telemetry, visíveis a administradores e a quem tem acesso de auditoria do workspace: nunca envie segredos, chaves ou PII/CPF em cards ou notas. Não instale pelo marketplace de plugins (traz skills junto), não use credencial de time (client_credentials) nem aprove códigos de device flow iniciados por terceiros, e revogue o acesso no card da página Agents do Ultra quando não estiver em uso."
     },
     {
       "id": "filesystem",
