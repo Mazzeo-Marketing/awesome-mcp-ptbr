@@ -1,7 +1,7 @@
 {
-  "versao": "1.0.0",
+  "versao": "1.1.0",
   "idioma": "pt-BR",
-  "atualizado_em": "2026-12-08",
+  "atualizado_em": "2026-12-11",
   "servidores": [
     {
       "id": "supabase",
@@ -210,6 +210,18 @@
       "guia_mazyos": "https://blog.mazyos.com.br/mcp/servidores",
       "quando_usar": "Conectar rapidamente ferramentas legadas sem escrever integração manual quando o volume é baixo.",
       "escopo_seguranca": "Ative apenas as ações específicas no painel do Zapier; cada execução consome tarefas do plano."
+    },
+    {
+      "id": "tokportal",
+      "nome": "TokPortal MCP",
+      "mantenedor": "TokPortal",
+      "oficial": true,
+      "categoria": "Marketing e Redes Sociais",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http tokportal https://app.tokportal.com/api/ext/mcp",
+      "doc_oficial": "https://developers.tokportal.com/mcp/",
+      "quando_usar": "Pedir cotação, agendar publicações e acompanhar métricas em contas de TikTok e Instagram criadas e operadas pela equipe do TokPortal (serviço de terceiro, não mantido pelo TikTok nem pela Meta).",
+      "escopo_seguranca": "Conecte via OAuth 2.1 (PKCE) e, na tela de consentimento, escolha o nível Read-only; com chave de API, use o escopo read. Cotações e métricas não debitam créditos; compras de contas, publicações e geração por IA debitam créditos: nunca dê aprovação automática e confirme cada pedido. Depois de timeout, repita com a mesma idempotency_key; se o preço ou a cotação mudar, pare, cote de novo e confirme outra vez. As contas são operadas pelo TokPortal: confira as políticas de autenticidade do TikTok e da Meta antes de contratar. No modo stdio, fixe uma versão explícita do pacote igual ou posterior à 1.15.1 (a 1.15.0 não envia o header de sandbox no dry_run) e leia TOKPORTAL_API_KEY do ambiente, nunca de arquivo versionado. Revogue o acesso do conector no portal do TokPortal quando não estiver em uso."
     },
     {
       "id": "figma",

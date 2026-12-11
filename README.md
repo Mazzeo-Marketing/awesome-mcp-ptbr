@@ -2,7 +2,7 @@
 
 Catálogo curado em português brasileiro de servidores **MCP (Model Context Protocol)** oficiais e de referência para quem constrói software, sites, automações e operações com IA no Brasil.
 
-Filtro simples: **só servidores oficiais** (mantidos pela própria empresa dona da ferramenta ou pelo projeto de referência do protocolo), com comando pronto para ligar no Claude Code, exemplos de `.mcp.json` sem segredos expostos e orientação prática de segurança.
+Filtro simples: **só servidores oficiais** (mantidos pela própria empresa dona da ferramenta ou pelo projeto de referência do protocolo), com comando pronto para ligar no Claude Code, exemplos de `.mcp.json` sem segredos expostos e orientação prática de segurança. Servidores de intermediários que operam contas em plataformas de terceiros (ex.: contas de TikTok ou Instagram geridas pelo próprio fornecedor) só entram com aprovação explícita da curadoria e com essa ressalva escrita na coluna **Quando usar**.
 
 ## Como ligar um servidor MCP em 1 comando
 
@@ -60,6 +60,12 @@ Os mesmos dados existem em formato estruturado em [`catalogo/servidores.json`](c
 | --- | --- | --- | --- | --- |
 | **n8n MCP** | n8n | `http` | Buscar, disparar e testar workflows da sua instância n8n | [Docs](https://docs.n8n.io/connect/connect-to-n8n-mcp-server/) · [Guia PT-BR](https://blog.mazyos.com.br/n8n/mcp) |
 | **Zapier MCP** | Zapier | `http` | Disparar ações em apps legados sem escrever integração manual | [Docs](https://docs.zapier.com/mcp/get-started/connect/claude-code) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
+
+### Marketing e Redes Sociais
+
+| Servidor | Mantenedor | Transporte | Quando usar | Documentação & Guia |
+| --- | --- | --- | --- | --- |
+| **TokPortal MCP** | TokPortal | `http` | Agendar posts e acompanhar métricas em contas TikTok/Instagram operadas pela equipe do TokPortal (terceiro, não oficial do TikTok/Meta) | [Docs](https://developers.tokportal.com/mcp/) · [GitHub](https://github.com/tokportal/tokportal-mcp) |
 
 ### Design, Mídia e Voz
 
