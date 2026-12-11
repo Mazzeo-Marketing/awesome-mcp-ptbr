@@ -82,6 +82,7 @@ Os mesmos dados existem em formato estruturado em [`catalogo/servidores.json`](c
 | **Notion MCP** | Notion | `http` | Briefings de clientes, wikis internas e bases de conhecimento | [Docs](https://developers.notion.com/guides/mcp/get-started-with-mcp) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
 | **Slack MCP** | Slack | `http` | Buscar threads, resumir canais e publicar atualizações assíncronas | [Docs](https://docs.slack.dev/ai/slack-mcp-server/) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
 | **ClickUp MCP** | ClickUp | `http` | Consultar backlog, prazos e atualizar entregas da operação | [Docs](https://developer.clickup.com/docs/connect-an-ai-assistant-to-clickups-mcp-server) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
+| **Ultra MCP** | Ultra | `http` | Buscar conhecimento da equipe, usar skills compartilhadas e criar ou achar cards de trabalho | [Docs](https://www.ultramcp.com/documentation/agents/overview) |
 
 ### Referência Local e Utilitários
 
