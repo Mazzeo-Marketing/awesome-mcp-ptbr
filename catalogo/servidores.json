@@ -263,6 +263,18 @@
       "escopo_seguranca": "Monitore consumo de caracteres/créditos e limite a chave de API no painel."
     },
     {
+      "id": "kite",
+      "nome": "Kite MCP",
+      "mantenedor": "Kite",
+      "oficial": true,
+      "categoria": "Design, Mídia e Voz",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http kite https://kite.new/api/mcp",
+      "doc_oficial": "https://github.com/kitedotnew/kite-agent-plugins",
+      "quando_usar": "Desenhar camadas editáveis (frames, texto, componentes, auto layout) na tela de design do Kite (kite.new), no mesmo arquivo que a equipe edita.",
+      "escopo_seguranca": "Autorize via OAuth apenas a conta e os arquivos necessários e revise as alterações feitas pelo agente."
+    },
+    {
       "id": "notion",
       "nome": "Notion MCP",
       "mantenedor": "Notion",
