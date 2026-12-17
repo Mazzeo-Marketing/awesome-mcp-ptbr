@@ -74,6 +74,7 @@ Os mesmos dados existem em formato estruturado em [`catalogo/servidores.json`](c
 | **Figma MCP Server** | Figma | `http` | Ler tokens, tipografia e layout para gerar código fiel | [Docs](https://developers.figma.com/docs/figma-mcp-server/) · [Guia PT-BR](https://blog.mazyos.com.br/figma-com-ia) |
 | **Canva MCP** | Canva | `http` | Criar variações de peças e revisar identidade visual | [Docs](https://www.canva.dev/docs/apps/mcp/) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
 | **ElevenLabs MCP** | ElevenLabs | `http` | Gerar narração PT-BR e configurar agentes de voz | [Docs](https://elevenlabs.io/docs/eleven-agents/operate/hosted-mcp) · [Guia PT-BR](https://blog.mazyos.com.br/elevenlabs-whatsapp) |
+| **Magic Hour MCP** | Magic Hour | `http` | Gerar e editar vídeos, imagens e voz com IA (text-to-video, image-to-video, lip sync) via servidor remoto oficial | [Docs](https://magichour.ai/mcp) · [GitHub](https://github.com/magichourhq/magic-hour-mcp) |
 
 ### Produtividade e Operação
 
