@@ -263,6 +263,18 @@
       "escopo_seguranca": "Monitore consumo de caracteres/créditos e limite a chave de API no painel."
     },
     {
+      "id": "magichour",
+      "nome": "Magic Hour MCP",
+      "mantenedor": "Magic Hour",
+      "oficial": true,
+      "categoria": "Design, Mídia e Voz",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http magic-hour https://mcp.magichour.ai/",
+      "doc_oficial": "https://magichour.ai/mcp",
+      "quando_usar": "Gerar e editar vídeos, imagens e voz com IA (text-to-video, image-to-video, lip sync e geração de voz) direto do agente.",
+      "escopo_seguranca": "Autentique com OAuth 2.1 ou chave de API dedicada e monitore o consumo de créditos no painel da Magic Hour."
+    },
+    {
       "id": "notion",
       "nome": "Notion MCP",
       "mantenedor": "Notion",
