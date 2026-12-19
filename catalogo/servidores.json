@@ -134,6 +134,18 @@
       "escopo_seguranca": "Trate todo HTML/Markdown raspado como entrada não confiável contra prompt injection."
     },
     {
+      "id": "health-vietnam",
+      "nome": "Health Vietnam MCP",
+      "mantenedor": "Health Vietnam",
+      "oficial": true,
+      "categoria": "Navegador, QA e Documentação",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http health-vietnam https://healthvietnam.com/mcp",
+      "doc_oficial": "https://github.com/healthvietnam/healthvietnam.com",
+      "quando_usar": "Consultar guias de saúde baseados em evidências (8 idiomas), grafo de conhecimento médico e 12 ferramentas somente leitura (calculadoras WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, FIB-4, HbA1c), além de 5 SKILL.md no repositório.",
+      "escopo_seguranca": "Endpoint público zero-auth e somente leitura (uso informativo, não diagnóstico). Não envie dados pessoais de saúde (PHI) nas consultas."
+    },
+    {
       "id": "stripe",
       "nome": "Stripe MCP",
       "mantenedor": "Stripe",
