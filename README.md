@@ -44,6 +44,7 @@ Os mesmos dados existem em formato estruturado em [`catalogo/servidores.json`](c
 | **Chrome DevTools MCP** | Google Chrome Team | `stdio` | Medir Core Web Vitals, rede e console no Chrome real | [GitHub](https://github.com/ChromeDevTools/chrome-devtools-mcp) · [Guia PT-BR](https://blog.mazyos.com.br/mcp/servidores) |
 | **Context7 MCP** | Upstash | `http` | Puxar documentação atualizada de frameworks e SDKs sem alucinar API velha | [GitHub](https://github.com/upstash/context7) · [Guia PT-BR](https://blog.mazyos.com.br/context7-mcp) |
 | **Firecrawl MCP** | Firecrawl | `stdio` | Extrair sites em Markdown limpo para redesign e pesquisa | [GitHub](https://github.com/firecrawl/firecrawl-mcp-server) · [Guia PT-BR](https://blog.mazyos.com.br/firecrawl) |
+| **Health Vietnam MCP** | Health Vietnam | `http` | Referência clínica e nutricional em 8 idiomas, grafo de conhecimento e calculadoras clínicas gratuitas (somente leitura) | [GitHub](https://github.com/healthvietnam/healthvietnam.com) · [MCP Card](https://healthvietnam.com/.well-known/mcp.json) |
 
 ### Pagamentos, CRM e Vendas (incl. Brasil)
 
