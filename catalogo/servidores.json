@@ -302,6 +302,19 @@
       "escopo_seguranca": "Revise mudanças de status e atribuições antes de mover listas inteiras."
     },
     {
+      "id": "altworthy",
+      "nome": "Altworthy MCP",
+      "mantenedor": "Scheduled B.V.",
+      "oficial": true,
+      "categoria": "Produtividade e Operação",
+      "transporte": "http",
+      "comando_claude_code": "claude mcp add --transport http altworthy https://altworthy.com/mcp",
+      "doc_oficial": "https://altworthy.com/agents",
+      "guia_mazyos": "",
+      "quando_usar": "Comparar preços, licenças e proprietários de alternativas ao Gmail e a outros serviços das grandes empresas de tecnologia.",
+      "escopo_seguranca": "As consultas são gratuitas e dispensam cadastro. O limite é de 1.000 resultados por dia por pessoa ou endereço. Enviar produtos, propor correções e acompanhar solicitações exige OAuth."
+    },
+    {
       "id": "filesystem",
       "nome": "Filesystem MCP (Referência)",
       "mantenedor": "Model Context Protocol",
